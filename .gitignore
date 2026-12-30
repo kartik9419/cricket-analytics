@@ -1,0 +1,22 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Local virtual environments
+.venv/
+venv/
+env/
+
+# Local SQLite data (may contain user-entered records)
+cricket.db
+cricket.db-*
+*.sqlite
+*.sqlite3
+
+# Local backup copies
+*_backup.py
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
